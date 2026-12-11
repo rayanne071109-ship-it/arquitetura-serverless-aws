@@ -1,0 +1,4 @@
+# Dependências
+# Nenhuma obrigatória para o teste local (o handler não usa boto3).
+# boto3 é opcional, só para ligar a Lambda ao S3 de verdade na AWS:
+# boto3
